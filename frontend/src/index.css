@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f0c29;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Ant Design dark overrides */
+.ant-layout {
+  background: transparent !important;
+}
+
+.ant-menu-dark {
+  background: transparent !important;
+}
+
+.ant-menu-dark .ant-menu-item-selected {
+  background: rgba(124, 58, 237, 0.2) !important;
+  border-radius: 8px;
+}
+
+.ant-input,
+.ant-input-password .ant-input {
+  color: #fff !important;
+  background: rgba(255,255,255,0.08) !important;
+}
+
+.ant-input::placeholder {
+  color: rgba(255,255,255,0.35) !important;
+}
+
+.ant-input-password .ant-input-suffix .anticon {
+  color: rgba(255,255,255,0.4) !important;
+}
+
+/* Dark table styles */
+.dark-table .ant-table {
+  background: transparent !important;
+  color: #e2e8f0;
+}
+
+.dark-table .ant-table-thead > tr > th {
+  background: rgba(124, 58, 237, 0.15) !important;
+  color: #a78bfa !important;
+  border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+  font-weight: 600;
+}
+
+.dark-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(255,255,255,0.06) !important;
+  background: transparent !important;
+}
+
+.dark-table .ant-table-tbody > tr:hover > td {
+  background: rgba(255,255,255,0.04) !important;
+}
+
+.dark-table .ant-table-cell {
+  color: #e2e8f0 !important;
+}
+
+.dark-table .ant-pagination .ant-pagination-item a {
+  color: #a78bfa !important;
+}
+
+.dark-table .ant-pagination .ant-pagination-item-active {
+  background: rgba(124, 58, 237, 0.3) !important;
+  border-color: #7c3aed !important;
+}
+
+.dark-table .ant-empty-description {
+  color: rgba(255,255,255,0.4) !important;
+}
+
+.dark-table .ant-spin-text {
+  color: #a78bfa !important;
+}
+
+/* Loading spinner override */
+.ant-spin-text {
+  color: #a78bfa !important;
+}
+
+/* Card hover effect */
+.ant-card-hoverable:hover {
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.15);
+}
+
+.ant-card {
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #302b63;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+/* Link reset */
+a {
+  text-decoration: none;
+  color: inherit;
+}
